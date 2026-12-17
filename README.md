@@ -1199,5 +1199,6 @@ A collection of LeetCode(may include other platforms as well) questions to ace t
 | ------- |
 | [0176-second-highest-salary](https://github.com/Sujal-cloud/DSA-Problems/tree/master/0176-second-highest-salary) |
 | [0584-find-customer-referee](https://github.com/Sujal-cloud/DSA-Problems/tree/master/0584-find-customer-referee) |
+| [0595-big-countries](https://github.com/Sujal-cloud/DSA-Problems/tree/master/0595-big-countries) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Sujal-cloud/DSA-Problems/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
